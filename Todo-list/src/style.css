@@ -36,7 +36,7 @@ p {
 }
 
 input[type="text"]{
-    width: 75%;
+    width: 72%;
     padding: 3px;
     border-radius: 5px;
     border-color: rgb(100, 83, 253);
@@ -107,7 +107,6 @@ span {
 }
 
 /* Extra small devices (phones, 480px and down) */
-
 @media (max-width: 480px) {
   /* Mobile portrait styles */
   .todo-box {
