@@ -1,0 +1,102 @@
+* {
+    display: block;
+    box-sizing: border-box;
+    text-rendering: optimizeLegibility;
+    -webkit-box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+}
+
+.sidebar {
+    font-size: 0.8rem;
+    background-color:rgb(202, 255, 137);
+    border: 1px solid rgb(77, 231, 60);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.196);
+    border-radius: 0 1rem 1rem 0;
+    width: 300px;
+    height: 100vh;
+    padding: 1rem;
+}
+
+h1, p {
+    text-align: left;
+    padding: 1rem;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.calculator {
+    background-color: rgb(41, 44, 53);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.352);
+    justify-content: center;
+    align-items: center;
+    padding: 1.4rem 1rem 1rem 1rem;
+    border-radius: 1rem;
+    width: auto;
+    height: auto;
+}
+
+.calculator-display {
+    background-color: rgba(255, 255, 255, 0.936);
+    border: 1px solid rgba(60, 74, 231, 0.139);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.196);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    text-align: right;
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.2rem;
+}
+
+.btn {
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    background-color: rgb(196, 199, 192);
+    border: 1px solid rgba(60, 74, 231, 0.139);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.196);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin: 0.2rem;
+}
+
+.btn:hover {
+    font-weight:bolder;
+    background-color: rgb(25, 188, 69);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+#add {
+    font-weight:bolder;
+    background-color: rgb(49, 171, 47);
+    color:rgb(255, 255, 255)
+}
+
+#subtract {
+    font-weight:bolder;
+    background-color: rgba(248, 122, 11, 0.962);
+    color:rgb(255, 255, 255)
+}
+
+#multiply {
+    font-weight:bolder;
+    background-color: rgba(88, 82, 76, 0.962);
+    color:rgb(255, 255, 255)
+}

@@ -6,12 +6,45 @@
     <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
     <script type="module" src="./index.js" defer></script>
     <link rel="stylesheet" href="./main.css">
-    <title>Document</title>
-    
 </head>
 <body>
-    <div>
-        <h1>Something for now</h1>
-    </div>
+    <aside class="sidebar" id="menu">
+        <div class="summary">
+            <h1>Calculator App</h1>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+        </div>
+        <div class="history">
+            <ul>
+                <li class="history-item"></li>
+            </ul>
+        </div>
+    </aside>
+    <main>
+        <div class="calculator">
+            <div class="calculator-display">
+                <div class="calculator-display__history" id="display-history"></div>
+                <div class="calculator-display__result" id="display-result">0</div>
+            </div>
+            <div class="calculator-buttons">
+                <button class="btn">1</button>
+                <button class="btn">2</button>
+                <button class="btn">3</button>
+                <button class="btn" id="add">+</button>
+            </div>
+            <div class="calculator-buttons">
+                <button class="btn">4</button>
+                <button class="btn">5</button>
+                <button class="btn">6</button>
+                <button class="btn" id="subtract">-</button>
+            </div>
+            <div class="calculator-buttons">
+                <button class="btn">7</button>
+                <button class="btn">8</button>
+                <button class="btn">9</button>
+                <button class="btn" id="multiply">*</button>
+            </div>
+        </div>
+    </main>
 </body>
 </html>
