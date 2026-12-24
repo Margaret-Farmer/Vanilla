@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    text-size-adjust: 100%;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    display: block;
+    background-color: rgba(95, 162, 221, 0.13);
+    border: 1px solid rgba(192, 220, 245, 0.872);
+    box-shadow: 0 10px 20px rgb(192, 226, 255);
+    border-radius: 4px;
+    width: 250px;
+    height: 150px;
+    padding: 8px;
+    margin: 15px;
+}
+
+.weather-area {
+    display: flex;
+    background: linear-gradient(120deg,rgba(171, 192, 211, 0.354 ), rgba(144, 195, 239, 0.40), rgba(250, 175, 175, 0.222) );
+    background-blend-mode: multiply;
+    box-shadow: 1px 1px 3px rgba(131, 154, 174, 0.759);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.weather-icon {
+    background-color: rgb(25, 28, 99);
+    box-shadow: 1px 1px 3px rgba(40, 55, 69, 0.842);
+    border-radius: 1.3rem;
+    width: 5rem;
+    padding: 12px;
+}
+
+.degrees {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 1px 0 3px rgba(35, 126, 211, 0.807);
+    color: rgb(77, 26, 140);
+    text-align: right;
+    font-size: 2em;
+    font-weight: 600;
+    padding: 6px;
+}
+
+footer {
+    text-align: center;
+    margin: 8rem;
+}
