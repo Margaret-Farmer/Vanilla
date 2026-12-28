@@ -32,7 +32,7 @@
 
 .weather-area {
     display: flex;
-    background: linear-gradient(120deg,rgba(171, 192, 211, 0.354 ), rgba(144, 195, 239, 0.40), rgba(250, 175, 175, 0.222) );
+    background: linear-gradient(120deg,rgba(255, 255, 255, 0.924), rgba(144, 195, 239, 0.251), rgba(250, 175, 175, 0.222) );
     background-blend-mode: multiply;
     box-shadow: 1px 1px 3px rgba(131, 154, 174, 0.759);
     border-radius: 8px;
